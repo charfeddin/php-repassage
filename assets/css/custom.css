@@ -1,0 +1,123 @@
+/* Custom styles for InnovationHub BackOffice (copied from the provided prompt) */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #e74c3c;
+    --light-color: #ecf0f1;
+    --dark-color: #2c3e50;
+}
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar-brand {
+    font-weight: 700;
+    color: var(--secondary-color) !important;
+}
+.sidebar {
+    background-color: var(--primary-color);
+    color: white;
+    height: calc(100vh - 56px);
+    position: sticky;
+    top: 56px;
+}
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0.8rem 1rem;
+    border-left: 3px solid transparent;
+}
+.sidebar .nav-link:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.sidebar .nav-link.active {
+    color: white;
+    border-left-color: var(--secondary-color);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.sidebar .nav-link i {
+    margin-right: 10px;
+}
+.card-idea {
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.card-idea:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.stats-card {
+    border-radius: 10px;
+    border: none;
+    transition: transform 0.3s;
+}
+.stats-card:hover {
+    transform: translateY(-3px);
+}
+.bg-primary-gradient {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+}
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+}
+.rating {
+    unicode-bidi: bidi-override;
+    direction: rtl;
+    text-align: center;
+}
+.rating > span {
+    display: inline-block;
+    position: relative;
+    width: 1.1em;
+    color: #ddd;
+    cursor: pointer;
+}
+.rating > span:hover:before,
+.rating > span:hover ~ span:before {
+    content: "\2605";
+    position: absolute;
+    color: #f8ce0b;
+}
+.idea-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+.status-new {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+.status-evaluation {
+    background-color: #fff8e1;
+    color: #ff8f00;
+}
+.status-approved {
+    background-color: #e8f5e9;
+    color: #388e3c;
+}
+.status-rejected {
+    background-color: #ffebee;
+    color: #d32f2f;
+}
+.dashboard-header {
+    background-color: white;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+}
+.theme-badge {
+    background-color: #e0f7fa;
+    color: #006064;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+}
